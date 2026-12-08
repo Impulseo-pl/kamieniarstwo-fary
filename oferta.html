@@ -17,153 +17,190 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#86663a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=85b784b7">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208">
 </head>
 <body>
 
-<header class="nav">
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="tb-left">
+      <span class="tb-item tb-area"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="12" cy="9.5" r="2.4" fill="currentColor"/></svg> Chocznia i&nbsp;okoliczne cmentarze</span>
+    </div>
+    <div class="tb-right">
+      <a class="tb-item tb-mail" href="mailto:zajdadaniel75@gmail.com"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="5.5" width="17.6" height="13" rx="1.6" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> zajdadaniel75@gmail.com</a>
+      <a class="tb-item tb-phone" href="tel:+48604328010"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> +48 604 328 010</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="brand brand-has-logo" href="index.html"><img class="brand-logo" src="img/logo.jpg" alt="Kamieniarstwo Fary" width="626" height="626" decoding="async"></a>
-    <nav class="nav-links">
+    <a class="brand" href="index.html" aria-label="Kamieniarstwo Fary - strona główna">
+      <img class="brand-logo" src="img/logo.jpg" alt="Kamieniarstwo Fary" width="626" height="626" decoding="async">
+      <span class="brand-txt"><b>Kamieniarstwo Fary</b><span class="sub">Nagrobki · Chocznia</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
       <a href="index.html">Strona główna</a>
-      <a href="realizacje.html">Realizacje</a>
+      <a href="o-nas.html">O&nbsp;nas</a>
       <a href="oferta.html" class="active" aria-current="page">Oferta</a>
-      <a href="o-nas.html">O nas</a>
+      <a href="realizacje.html">Realizacje</a>
       <a href="kontakt.html">Kontakt</a>
-      <a href="kontakt.html" class="btn btn-accent">Zapytaj o wycenę</a>
+      <a href="kontakt.html" class="btn btn-accent nav-cta">Zapytaj o&nbsp;wycenę</a>
     </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="top">
 <section class="pagehead">
-  <img src="img/g8.jpg" alt="Kamieniarstwo Fary - Czym się zajmuję" width="1600" height="1066" decoding="async">
+  <img src="img/g8.jpg" alt="Kamieniarstwo Fary - Czym się zajmuję" width="1600" height="1066" decoding="async" fetchpriority="high">
   <div class="wrap">
     <span class="eyebrow">Oferta</span>
     <h1>Czym się zajmuję</h1>
+    <p>Nagrobki, grobowce, dopisy i&nbsp;renowacje. Każdy pomnik od projektu po montaż.</p>
   </div>
 </section>
-<section>
-  <div class="wrap">
-    <div class="svc-row reveal">
-      <div class="svc-row-art"><img src="img/g2.jpg" alt="Nagrobki pojedyncze" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div>
-        <span class="num">01</span>
-        <h3>Nagrobki pojedyncze</h3>
-        <p class="muted">Nagrobek pojedynczy robię od początku do końca sam: projekt z wymiarami, docięcie i polerowanie kamienia, liternictwo, na końcu montaż. Fundament zbroję i daję mu związać, dlatego pomnik stoi prosto także po latach. Na życzenie pokażę podobne prace, które już stoją na okolicznych cmentarzach.</p>
+<nav class="crumbs" aria-label="Okruszki"><div class="wrap crumbs-inner"><a href="index.html">Strona główna</a><span class="sep">/</span><span aria-current="page">Oferta</span></div></nav>
+<section class="section">
+  <div class="wrap svc-rows">
+    <div class="promise-grid svc-row" id="nagrobki-pojedyncze">
+      <div class="promise-media reveal"><img src="img/g2.jpg" alt="Nagrobki pojedyncze" decoding="async"></div>
+      <div class="promise-copy reveal">
+        <span class="eyebrow">01</span>
+        <h2>Nagrobki pojedyncze</h2>
+        <p>Nagrobek pojedynczy robię od początku do końca sam: projekt z&nbsp;wymiarami, docięcie i&nbsp;polerowanie kamienia, liternictwo, na końcu montaż. Fundament zbroję i&nbsp;daję mu związać, dlatego pomnik stoi prosto także po latach. Na życzenie pokażę podobne prace, które już stoją na okolicznych cmentarzach.</p>
+        <a href="kontakt.html" class="btn btn-outline">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="svc-row rev reveal">
-      <div class="svc-row-art"><img src="img/g3.jpg" alt="Nagrobki podwójne i rodzinne" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div>
-        <span class="num">02</span>
-        <h3>Nagrobki podwójne i rodzinne</h3>
-        <p class="muted">Nagrobek podwójny to cięższa płyta i większe siły na fundament - dlatego pod spodem robię pełne zbrojenie na całej powierzchni. Tablice rozmieszczam tak, żeby napisy obu osób były czytelne z alejki. Formę dobiorę do kwatery i sąsiednich pomników.</p>
+    <div class="promise-grid svc-row flip" id="nagrobki-podwojne">
+      <div class="promise-media reveal"><img src="img/g3.jpg" alt="Nagrobki podwójne i rodzinne" decoding="async"></div>
+      <div class="promise-copy reveal">
+        <span class="eyebrow">02</span>
+        <h2>Nagrobki podwójne i&nbsp;rodzinne</h2>
+        <p>Nagrobek podwójny to cięższa płyta i&nbsp;większe siły na fundament - dlatego pod spodem robię pełne zbrojenie na całej powierzchni. Tablice rozmieszczam tak, żeby napisy obu osób były czytelne z&nbsp;alejki. Formę dobiorę do kwatery i&nbsp;sąsiednich pomników.</p>
+        <a href="kontakt.html" class="btn btn-outline">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="svc-row reveal">
-      <div class="svc-row-art"><img src="img/g4.jpg" alt="Grobowce i piwnice" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div>
-        <span class="num">03</span>
-        <h3>Grobowce i piwnice</h3>
-        <p class="muted">Do grobowca nikt nie wraca z poprawkami, dlatego głębokość wykopu ustalam pod liczbę planowanych pochówków. Komory muruję i zbroję pod wymiar kwatery, z odprowadzeniem wody. Płytę wierzchnią osadzam tak, żeby przy kolejnym pochówku dało się ją bezpiecznie podnieść.</p>
+    <div class="promise-grid svc-row" id="grobowce">
+      <div class="promise-media reveal"><img src="img/g4.jpg" alt="Grobowce i piwnice" decoding="async"></div>
+      <div class="promise-copy reveal">
+        <span class="eyebrow">03</span>
+        <h2>Grobowce i&nbsp;piwnice</h2>
+        <p>Do grobowca nikt nie wraca z&nbsp;poprawkami, dlatego głębokość wykopu ustalam pod liczbę planowanych pochówków. Komory muruję i&nbsp;zbroję pod wymiar kwatery, z&nbsp;odprowadzeniem wody. Płytę wierzchnią osadzam tak, żeby przy kolejnym pochówku dało się ją bezpiecznie podnieść.</p>
+        <a href="kontakt.html" class="btn btn-outline">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="svc-row rev reveal">
-      <div class="svc-row-art"><img src="img/g5.jpg" alt="Liternictwo i dopisy" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div>
-        <span class="num">04</span>
-        <h3>Liternictwo i dopisy</h3>
-        <p class="muted">Dopis kolejnej osoby wykonuję zwykle na cmentarzu, bez zdejmowania tablicy. Krój i wielkość liter dobieram do istniejącego napisu, żeby nowy wiersz nie odstawał od starego. Treść i daty uzgadniam z rodziną na piśmie, zanim zacznę kuć.</p>
+    <div class="promise-grid svc-row flip" id="dopisy">
+      <div class="promise-media reveal"><img src="img/g5.jpg" alt="Liternictwo i dopisy" decoding="async"></div>
+      <div class="promise-copy reveal">
+        <span class="eyebrow">04</span>
+        <h2>Liternictwo i&nbsp;dopisy</h2>
+        <p>Dopis kolejnej osoby wykonuję zwykle na cmentarzu, bez zdejmowania tablicy. Krój i&nbsp;wielkość liter dobieram do istniejącego napisu, żeby nowy wiersz nie odstawał od starego. Treść i&nbsp;daty uzgadniam z&nbsp;rodziną na piśmie, zanim zacznę kuć.</p>
+        <a href="kontakt.html" class="btn btn-outline">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="svc-row reveal">
-      <div class="svc-row-art"><img src="img/g6.jpg" alt="Renowacja i czyszczenie nagrobków" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div>
-        <span class="num">05</span>
-        <h3>Renowacja i czyszczenie nagrobków</h3>
-        <p class="muted">Poczerniała płyta i zacieki po zniczach nie przekreślają pomnika. Kamień myję środkami do kamienia naturalnego, zmatowiały granit poleruję, a elementy, które ruszyły się po zimach, ustawiam na nowo. Zdjęcia przed i po dostaniesz na telefon.</p>
+    <div class="promise-grid svc-row" id="renowacja">
+      <div class="promise-media reveal"><img src="img/g6.jpg" alt="Renowacja i czyszczenie" decoding="async"></div>
+      <div class="promise-copy reveal">
+        <span class="eyebrow">05</span>
+        <h2>Renowacja i&nbsp;czyszczenie</h2>
+        <p>Poczerniała płyta i&nbsp;zacieki po zniczach nie przekreślają pomnika. Kamień myję środkami do kamienia naturalnego, zmatowiały granit poleruję, a&nbsp;elementy, które ruszyły się po zimach, ustawiam na nowo. Zdjęcia przed i&nbsp;po dostaniesz na telefon.</p>
+        <a href="kontakt.html" class="btn btn-outline">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="svc-row rev reveal">
-      <div class="svc-row-art"><img src="img/g7.jpg" alt="Wazony, lampiony i tablice" loading="lazy" width="1600" height="1066" decoding="async"></div>
-      <div>
-        <span class="num">06</span>
-        <h3>Wazony, lampiony i tablice</h3>
-        <p class="muted">Tablice, krzyże i wazony dorabiam także do pomników, których nie stawiałem. Wystarczy zdjęcie i wymiary - dobiorę kamień możliwie blisko oryginału, a jak idealnego dopasowania nie da się uzyskać, powiem to przed zamówieniem.</p>
+    <div class="promise-grid svc-row flip" id="dodatki">
+      <div class="promise-media reveal"><img src="img/g7.jpg" alt="Wazony, lampiony i tablice" decoding="async"></div>
+      <div class="promise-copy reveal">
+        <span class="eyebrow">06</span>
+        <h2>Wazony, lampiony i&nbsp;tablice</h2>
+        <p>Tablice, krzyże i&nbsp;wazony dorabiam także do pomników, których nie stawiałem. Wystarczy zdjęcie i&nbsp;wymiary - dobiorę kamień możliwie blisko oryginału, a&nbsp;jak idealnego dopasowania nie da się uzyskać, powiem to przed zamówieniem.</p>
+        <a href="kontakt.html" class="btn btn-outline">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
-    </div>
-  </div>
-</section>
-<section class="trust">
-  <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Jak pracujemy</span>
-      <h2>Od rozmowy do realizacji</h2>
-      <p>Cztery kroki, żadnych niespodzianek po drodze.</p>
-    </div>
-    <div class="svc-grid">
-      <div class="svc reveal"><div class="ic">Krok 01</div><h3>Kontakt i ustalenia</h3><p>Opowiadasz, czego potrzebujesz, a ja doradzam najlepsze rozwiązanie.</p></div>
-      <div class="svc reveal"><div class="ic">Krok 02</div><h3>Wycena i termin</h3><p>Dostajesz jasną cenę i termin, zanim cokolwiek ruszy.</p></div>
-      <div class="svc reveal"><div class="ic">Krok 03</div><h3>Solidne wykonanie</h3><p>Robię na czas i zgodnie z ustaleniami.</p></div>
     </div>
   </div>
 </section>
-<section class="cta">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Współpraca</span>
-      <h2>Która z usług Cię interesuje?</h2>
-      <p>Napisz, co chcesz zrobić - odpowiem z propozycją i wyceną.</p>
+
+<section class="why alt">
+  <div class="wrap why-grid">
+    <div class="why-copy reveal">
+      <span class="eyebrow">Krok po kroku</span>
+      <h2>Jak wygląda współpraca</h2>
+      <p>Od pierwszej rozmowy wiesz, co powstanie i&nbsp;ile zapłacisz. Każde zlecenie prowadzę według tej samej prostej ścieżki, bez kosztów dopisywanych po fakcie.</p>
+      <div class="why-cta-row">
+        <a href="kontakt.html" class="btn btn-primary">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a href="tel:+48604328010" class="why-tel">lub zadzwoń: <b>+48 604 328 010</b></a>
+      </div>
     </div>
-    <div class="cta-actions reveal">
-      <a href="kontakt.html" class="btn btn-light">Zapytaj o wycenę <span class="arr">→</span></a>
-      <a href="tel:+48604328010" class="btn btn-ghost btn-ghost-cta">+48 604 328 010</a>
+    <div class="why-values">
+      <div class="val reveal"><span class="val-ico" aria-hidden="true">01</span><h3>Kontakt i&nbsp;ustalenia</h3><p>Dzwonisz lub piszesz i&nbsp;mówisz, czego potrzebujesz: nowy pomnik, dopis albo odnowienie starego.</p></div>
+      <div class="val reveal"><span class="val-ico" aria-hidden="true">02</span><h3>Projekt i&nbsp;wycena</h3><p>Dostajesz projekt z&nbsp;wymiarami i&nbsp;cenę rozpisaną na pozycje, zanim cokolwiek ruszy.</p></div>
+      <div class="val reveal"><span class="val-ico" aria-hidden="true">03</span><h3>Zamówienie kamienia</h3><p>Kamień zamawiam dopiero wtedy, gdy projekt i&nbsp;cena w&nbsp;pełni Ci pasują.</p></div>
+      <div class="val reveal"><span class="val-ico" aria-hidden="true">04</span><h3>Montaż i&nbsp;formalności</h3><p>Stawiam pomnik na zbrojonym fundamencie, a&nbsp;formalności na cmentarzu biorę na siebie.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ctaband">
+  <div class="wrap reveal">
+    <h2>Która z&nbsp;usług Cię interesuje?</h2>
+    <p>Napisz, co chcesz zrobić - odpowiem z&nbsp;propozycją i&nbsp;wyceną.</p>
+    <div class="btn-row">
+      <a href="kontakt.html" class="btn btn-primary btn-lg">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a href="tel:+48604328010" class="btn btn-ghost-light btn-lg">+48 604 328 010</a>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <div class="name">Kamieniarstwo Fary</div>
-        <p>Najpierw zobaczysz projekt i pełną wycenę. Kamień zamawiam dopiero, gdy wszystko Ci pasuje.</p>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="foot-brand-lock">
+        <span class="foot-logo"><img src="img/logo.jpg" alt="Kamieniarstwo Fary" width="626" height="626" loading="lazy" decoding="async"></span>
+        <b>Kamieniarstwo Fary</b>
       </div>
-      <div class="foot-col">
-        <h4>Nawigacja</h4>
-        <a href="index.html">Strona główna</a>
-        <a href="realizacje.html">Realizacje</a>
-        <a href="oferta.html">Oferta</a>
-        <a href="o-nas.html">O nas</a>
-        <a href="kontakt.html">Kontakt</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+48604328010">+48 604 328 010</a>
-        <a href="mailto:zajdadaniel75@gmail.com">zajdadaniel75@gmail.com</a>
-        <p>Tadeusza Kościuszki 175, 34-123 Chocznia, Polska</p>
-        <a href="https://maps.google.com/?cid=6634509476828023107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">Jak dojechać →</a>
-      <div class="foot-soc">
-        <a class="soc" href="https://www.facebook.com/p/Kamieniarstwo-Fary-Chocznia-61576343774443/" target="_blank" rel="noopener" aria-label="Facebook - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
-        <a class="soc" href="https://maps.google.com/?cid=6634509476828023107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="Google - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" fill="currentColor"/></svg></a>
-      </div>
-      </div>
+      <p>Nagrobki pojedyncze, podwójne i&nbsp;rodzinne, grobowce, dopisy i&nbsp;renowacje. Chocznia i&nbsp;okoliczne cmentarze.</p>
     </div>
-    <div class="foot-bot">
-      <span>© 2026 Kamieniarstwo Fary</span>
-      <span>Projekt strony: <a class="foot-credit" href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+    <div class="foot-col">
+      <h3>Oferta</h3>
+      <a href="oferta.html#nagrobki-pojedyncze">Nagrobki pojedyncze</a>
+      <a href="oferta.html#nagrobki-podwojne">Nagrobki podwójne i&nbsp;rodzinne</a>
+      <a href="oferta.html#grobowce">Grobowce i&nbsp;piwnice</a>
+      <a href="oferta.html#dopisy">Liternictwo i&nbsp;dopisy</a>
+      <a href="oferta.html#renowacja">Renowacja i&nbsp;czyszczenie</a>
+      <a href="oferta.html#dodatki">Wazony, lampiony i&nbsp;tablice</a>
+    </div>
+    <div class="foot-col">
+      <h3>Nawigacja</h3>
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O&nbsp;nas</a>
+      <a href="oferta.html">Oferta</a>
+      <a href="realizacje.html">Realizacje</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="foot-col">
+      <h3>Kontakt</h3>
+      <a href="tel:+48604328010">+48 604 328 010</a>
+      <a href="mailto:zajdadaniel75@gmail.com">zajdadaniel75@gmail.com</a>
+      <span class="foot-plain">Tadeusza Kościuszki 175, <span class="nw">34-123 Chocznia</span></span>
+      <div class="foot-social">
+        <a class="soc" href="https://www.facebook.com/p/Kamieniarstwo-Fary-Chocznia-61576343774443/" target="_blank" rel="noopener" aria-label="Facebook - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
+        <a class="soc" href="https://maps.google.com/?cid=6634509476828023107&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="Google - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" fill="currentColor"/></svg></a>
+      </div>
     </div>
   </div>
+  <div class="foot-bot">
+    <span>© 2026 Kamieniarstwo Fary</span>
+    <span class="foot-credit">Projekt strony: <a href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+  </div>
 </footer>
-<div class="sticky-reserve"><a class="sr-book" href="kontakt.html">Zapytaj o wycenę</a><a class="sr-call" href="tel:+48604328010" aria-label="Zadzwoń"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg></a></div>
+<div class="sticky-call"><a class="sc-call" href="tel:+48604328010"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> Zadzwoń</a><a class="sc-quote" href="kontakt.html">Zapytaj o&nbsp;wycenę</a></div>
 <div class="demo-wazne" data-do="2026-12-14" data-cykl="3" hidden><svg class="dw-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2V12l3.3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="dw-txt"></span></div>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=20261208"></script>
 </body>
 </html>

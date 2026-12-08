@@ -17,104 +17,133 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#86663a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=85b784b7">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208">
 </head>
 <body>
 
-<header class="nav">
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="tb-left">
+      <span class="tb-item tb-area"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="12" cy="9.5" r="2.4" fill="currentColor"/></svg> Chocznia i&nbsp;okoliczne cmentarze</span>
+    </div>
+    <div class="tb-right">
+      <a class="tb-item tb-mail" href="mailto:zajdadaniel75@gmail.com"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="5.5" width="17.6" height="13" rx="1.6" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> zajdadaniel75@gmail.com</a>
+      <a class="tb-item tb-phone" href="tel:+48604328010"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> +48 604 328 010</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="brand brand-has-logo" href="index.html"><img class="brand-logo" src="img/logo.jpg" alt="Kamieniarstwo Fary" width="626" height="626" decoding="async"></a>
-    <nav class="nav-links">
+    <a class="brand" href="index.html" aria-label="Kamieniarstwo Fary - strona główna">
+      <img class="brand-logo" src="img/logo.jpg" alt="Kamieniarstwo Fary" width="626" height="626" decoding="async">
+      <span class="brand-txt"><b>Kamieniarstwo Fary</b><span class="sub">Nagrobki · Chocznia</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
       <a href="index.html">Strona główna</a>
-      <a href="realizacje.html" class="active" aria-current="page">Realizacje</a>
+      <a href="o-nas.html">O&nbsp;nas</a>
       <a href="oferta.html">Oferta</a>
-      <a href="o-nas.html">O nas</a>
+      <a href="realizacje.html" class="active" aria-current="page">Realizacje</a>
       <a href="kontakt.html">Kontakt</a>
-      <a href="kontakt.html" class="btn btn-accent">Zapytaj o wycenę</a>
+      <a href="kontakt.html" class="btn btn-accent nav-cta">Zapytaj o&nbsp;wycenę</a>
     </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="top">
 <section class="pagehead">
-  <img src="img/ph-realizacje.jpg" alt="Kamieniarstwo Fary - Nasze prace" width="1880" height="1253" decoding="async">
+  <img src="img/ph-realizacje.jpg" alt="Kamieniarstwo Fary - Nasze prace" width="1600" height="1066" decoding="async" fetchpriority="high">
   <div class="wrap">
     <span class="eyebrow">Realizacje</span>
     <h1>Nasze prace</h1>
     <p>Nagrobki pojedyncze, podwójne i&nbsp;rodzinne, z&nbsp;granitu w&nbsp;różnych kolorach i&nbsp;fakturach.</p>
   </div>
 </section>
-<section>
+<nav class="crumbs" aria-label="Okruszki"><div class="wrap crumbs-inner"><a href="index.html">Strona główna</a><span class="sep">/</span><span aria-current="page">Realizacje</span></div></nav>
+<section class="gallery-sec">
   <div class="wrap">
-    <div class="gallery">
-      <div class="tile t-two3 reveal"><img src="img/g2.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g3.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g4.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g5.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g6.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1400" height="950" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g7.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1600" height="1066" decoding="async"></div>
-      <div class="tile t-two3 reveal"><img src="img/g8.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1600" height="1066" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/g9.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1600" height="1066" decoding="async"></div>
-      <div class="tile t-third reveal"><img src="img/about.jpg" alt="Kamieniarstwo Fary" loading="lazy" width="1400" height="950" decoding="async"></div>
+    <div class="gallery" id="gallery">
+      <a class="tile reveal" href="img/g5.jpg" data-cap="Nagrobek z ciemnego granitu zimą"><img src="img/g5.jpg" alt="Nagrobek z ciemnego granitu zimą" decoding="async"></a>
+      <a class="tile reveal" href="img/g1.jpg" data-cap="Znicze i kwiaty na grobie jesienią"><img src="img/g1.jpg" alt="Znicze i kwiaty na grobie jesienią" decoding="async"></a>
+      <a class="tile reveal" href="img/g2.jpg" data-cap="Granitowy nagrobek z lampionami"><img src="img/g2.jpg" alt="Granitowy nagrobek z lampionami" decoding="async"></a>
+      <a class="tile reveal" href="img/g3.jpg" data-cap="Kamień z krzyżem i różą"><img src="img/g3.jpg" alt="Kamień z krzyżem i różą" decoding="async"></a>
+      <a class="tile reveal" href="img/g4.jpg" data-cap="Polerowany ciemny granit z lampionami"><img src="img/g4.jpg" alt="Polerowany ciemny granit z lampionami" decoding="async"></a>
+      <a class="tile reveal" href="img/g6.jpg" data-cap="Lampiony na kamiennej płycie"><img src="img/g6.jpg" alt="Lampiony na kamiennej płycie" loading="lazy" decoding="async"></a>
+      <a class="tile reveal" href="img/g7.jpg" data-cap="Znicze palące się wieczorem"><img src="img/g7.jpg" alt="Znicze palące się wieczorem" loading="lazy" decoding="async"></a>
+      <a class="tile reveal" href="img/g8.jpg" data-cap="Płyta z granitu z wykutym napisem"><img src="img/g8.jpg" alt="Płyta z granitu z wykutym napisem" loading="lazy" decoding="async"></a>
+      <a class="tile reveal" href="img/g9.jpg" data-cap="Granitowy nagrobek pod śniegiem"><img src="img/g9.jpg" alt="Granitowy nagrobek pod śniegiem" loading="lazy" decoding="async"></a>
     </div>
-    <p class="muted reveal" style="margin-top:var(--space-7);font-size:var(--text-sm);max-width:62ch">Zdjęcia poglądowe.</p>
+    <p class="gallery-note reveal">Zdjęcia poglądowe. Kliknij zdjęcie, aby je powiększyć.</p>
   </div>
 </section>
-<section class="cta">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Współpraca</span>
-      <h2>Spodobały Ci się nasze prace?</h2>
-      <p>Opowiedz, co trzeba zrobić - przygotujemy wycenę.</p>
-    </div>
-    <div class="cta-actions reveal">
-      <a href="kontakt.html" class="btn btn-light">Zapytaj o wycenę <span class="arr">→</span></a>
-      <a href="tel:+48604328010" class="btn btn-ghost btn-ghost-cta">+48 604 328 010</a>
+
+<section class="ctaband">
+  <div class="wrap reveal">
+    <h2>Spodobały Ci się nasze prace?</h2>
+    <p>Opowiedz, co trzeba zrobić - przygotuję wycenę.</p>
+    <div class="btn-row">
+      <a href="kontakt.html" class="btn btn-primary btn-lg">Zapytaj o&nbsp;wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a href="tel:+48604328010" class="btn btn-ghost-light btn-lg">+48 604 328 010</a>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <div class="name">Kamieniarstwo Fary</div>
-        <p>Najpierw zobaczysz projekt i pełną wycenę. Kamień zamawiam dopiero, gdy wszystko Ci pasuje.</p>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="foot-brand-lock">
+        <span class="foot-logo"><img src="img/logo.jpg" alt="Kamieniarstwo Fary" width="626" height="626" loading="lazy" decoding="async"></span>
+        <b>Kamieniarstwo Fary</b>
       </div>
-      <div class="foot-col">
-        <h4>Nawigacja</h4>
-        <a href="index.html">Strona główna</a>
-        <a href="realizacje.html">Realizacje</a>
-        <a href="oferta.html">Oferta</a>
-        <a href="o-nas.html">O nas</a>
-        <a href="kontakt.html">Kontakt</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+48604328010">+48 604 328 010</a>
-        <a href="mailto:zajdadaniel75@gmail.com">zajdadaniel75@gmail.com</a>
-        <p>Tadeusza Kościuszki 175, 34-123 Chocznia, Polska</p>
-        <a href="https://maps.google.com/?cid=6634509476828023107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">Jak dojechać →</a>
-      <div class="foot-soc">
-        <a class="soc" href="https://www.facebook.com/p/Kamieniarstwo-Fary-Chocznia-61576343774443/" target="_blank" rel="noopener" aria-label="Facebook - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
-        <a class="soc" href="https://maps.google.com/?cid=6634509476828023107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="Google - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" fill="currentColor"/></svg></a>
-      </div>
-      </div>
+      <p>Nagrobki pojedyncze, podwójne i&nbsp;rodzinne, grobowce, dopisy i&nbsp;renowacje. Chocznia i&nbsp;okoliczne cmentarze.</p>
     </div>
-    <div class="foot-bot">
-      <span>© 2026 Kamieniarstwo Fary</span>
-      <span>Projekt strony: <a class="foot-credit" href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+    <div class="foot-col">
+      <h3>Oferta</h3>
+      <a href="oferta.html#nagrobki-pojedyncze">Nagrobki pojedyncze</a>
+      <a href="oferta.html#nagrobki-podwojne">Nagrobki podwójne i&nbsp;rodzinne</a>
+      <a href="oferta.html#grobowce">Grobowce i&nbsp;piwnice</a>
+      <a href="oferta.html#dopisy">Liternictwo i&nbsp;dopisy</a>
+      <a href="oferta.html#renowacja">Renowacja i&nbsp;czyszczenie</a>
+      <a href="oferta.html#dodatki">Wazony, lampiony i&nbsp;tablice</a>
+    </div>
+    <div class="foot-col">
+      <h3>Nawigacja</h3>
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O&nbsp;nas</a>
+      <a href="oferta.html">Oferta</a>
+      <a href="realizacje.html">Realizacje</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="foot-col">
+      <h3>Kontakt</h3>
+      <a href="tel:+48604328010">+48 604 328 010</a>
+      <a href="mailto:zajdadaniel75@gmail.com">zajdadaniel75@gmail.com</a>
+      <span class="foot-plain">Tadeusza Kościuszki 175, <span class="nw">34-123 Chocznia</span></span>
+      <div class="foot-social">
+        <a class="soc" href="https://www.facebook.com/p/Kamieniarstwo-Fary-Chocznia-61576343774443/" target="_blank" rel="noopener" aria-label="Facebook - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
+        <a class="soc" href="https://maps.google.com/?cid=6634509476828023107&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="Google - Kamieniarstwo Fary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" fill="currentColor"/></svg></a>
+      </div>
     </div>
   </div>
+  <div class="foot-bot">
+    <span>© 2026 Kamieniarstwo Fary</span>
+    <span class="foot-credit">Projekt strony: <a href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+  </div>
 </footer>
-<div class="sticky-reserve"><a class="sr-book" href="kontakt.html">Zapytaj o wycenę</a><a class="sr-call" href="tel:+48604328010" aria-label="Zadzwoń"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg></a></div>
+<div class="sticky-call"><a class="sc-call" href="tel:+48604328010"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> Zadzwoń</a><a class="sc-quote" href="kontakt.html">Zapytaj o&nbsp;wycenę</a></div>
 <div class="demo-wazne" data-do="2026-12-14" data-cykl="3" hidden><svg class="dw-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2V12l3.3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="dw-txt"></span></div>
-
-<script src="assets/main.js"></script>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Zamknij">&times;</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Poprzednie">&lsaquo;</button>
+  <figure class="lb-figure"><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-next" id="lbNext" aria-label="Następne">&rsaquo;</button>
+</div>
+<script src="assets/main.js?v=20261208"></script>
 </body>
 </html>
